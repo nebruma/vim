@@ -1,0 +1,27 @@
+*nebruma.txt*            Dark, vibrant space colour scheme for Vim
+
+==============================================================================
+USAGE                                                        *nebruma-usage*
+
+    set termguicolors
+    colorscheme nebruma          " follows 'background'
+    colorscheme nebruma-dark   " dark
+    colorscheme nebruma-light    " light
+
+Without 'termguicolors', automatically matched 256-colour values are used.
+
+==============================================================================
+OPTIONS                                                    *nebruma-options*
+
+Set these before |:colorscheme|.
+
+*g:nebruma_italic*             0 turns off all italics.            Default 1
+*g:nebruma_italic_comments*    Italic comments.                    Default 1
+*g:nebruma_italic_keywords*    Italic declaration keywords.        Default 1
+*g:nebruma_italic_parameters*  Italic parameters and attributes.   Default 1
+*g:nebruma_transparent*        1 leaves the background unset.      Default 0
+
+lightline: >
+    let g:lightline = {'colorscheme': 'nebruma'}
+<
+ vim:tw=78:ts=8:ft=help:norl:

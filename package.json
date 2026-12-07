@@ -1,0 +1,15 @@
+{
+  "name": "@nebruma/vim",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Vim port. Only the build step needs Node; the colour scheme itself is plain Vimscript.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "vim -Nu NONE -i NONE -es -S tests/smoke.vim"
+  },
+  "devDependencies": {
+    "@nebruma/palette": "file:../palette"
+  },
+  "license": "MIT"
+}

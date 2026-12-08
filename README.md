@@ -11,8 +11,8 @@ It is the successor to [vim-space](https://github.com/dciccale/vim-space) (2018)
 ## Install
 
 ```vim
-" vim-plug (once published: Plug 'nebruma/vim', { 'as': 'nebruma' })
-Plug '~/git/nebruma/vim'
+" vim-plug
+Plug 'nebruma/vim', { 'as': 'nebruma' }
 
 syntax on
 filetype plugin indent on

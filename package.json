@@ -9,7 +9,7 @@
     "test": "vim -Nu NONE -i NONE -es -S tests/smoke.vim"
   },
   "devDependencies": {
-    "@nebruma/palette": "file:../palette"
+    "@nebruma/palette": "^0.1.0"
   },
   "license": "MIT"
 }

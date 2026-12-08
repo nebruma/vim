@@ -6,7 +6,7 @@
 
 A dark, vibrant space colour scheme for Vim 8.2+ and Vim 9, with a light flavour. It uses truecolour when `termguicolors` is on and falls back to automatically matched 256-colour values otherwise.
 
-It is the successor to [vim-space](https://github.com/dciccale/vim-space) (2018), rebuilt from a shared palette. On Neovim, use the [Neovim port](../nvim) instead: it adds Treesitter, LSP and plugin support.
+It is the successor to [vim-space](https://github.com/dciccale/vim-space) (2018), rebuilt from a shared palette. On Neovim, use the [Neovim port](https://github.com/nebruma/nvim) instead: it adds Treesitter, LSP and plugin support.
 
 ## Install
 

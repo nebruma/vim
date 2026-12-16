@@ -3,12 +3,12 @@
 function! s:palette(flavour) abort
   if a:flavour ==# 'light'
   let l:p = {'normal': {}, 'insert': {}, 'visual': {}, 'replace': {}, 'inactive': {}, 'tabline': {}}
-  let l:mid = [ ['#4a4560', '#ece9f3', 60, 255] ]
-  let l:p.normal.left = [ ['#e4e1ec', '#8a2fc2', 254, 92], ['#26213a', '#dfdbea', 235, 253] ]
-  let l:p.insert.left = [ ['#e4e1ec', '#06784f', 254, 29], ['#26213a', '#dfdbea', 235, 253] ]
-  let l:p.visual.left = [ ['#e4e1ec', '#935c00', 254, 94], ['#26213a', '#dfdbea', 235, 253] ]
-  let l:p.replace.left = [ ['#e4e1ec', '#c81a48', 254, 161], ['#26213a', '#dfdbea', 235, 253] ]
-  let l:p.normal.right = [ ['#26213a', '#dfdbea', 235, 253], ['#4a4560', '#ece9f3', 60, 255] ]
+  let l:mid = [ ['#3d3853', '#ece9f3', 237, 255] ]
+  let l:p.normal.left = [ ['#e4e1ec', '#8716c3', 254, 92], ['#1e1831', '#dfdbea', 234, 253] ]
+  let l:p.insert.left = [ ['#e4e1ec', '#03714a', 254, 29], ['#1e1831', '#dfdbea', 234, 253] ]
+  let l:p.visual.left = [ ['#e4e1ec', '#8b5704', 254, 94], ['#1e1831', '#dfdbea', 234, 253] ]
+  let l:p.replace.left = [ ['#e4e1ec', '#ba033f', 254, 161], ['#1e1831', '#dfdbea', 234, 253] ]
+  let l:p.normal.right = [ ['#1e1831', '#dfdbea', 234, 253], ['#3d3853', '#ece9f3', 237, 255] ]
   let l:p.insert.right = l:p.normal.right
   let l:p.visual.right = l:p.normal.right
   let l:p.replace.right = l:p.normal.right
@@ -16,15 +16,15 @@ function! s:palette(flavour) abort
   let l:p.insert.middle = l:mid
   let l:p.visual.middle = l:mid
   let l:p.replace.middle = l:mid
-  let l:p.inactive.left = [ ['#8a84a0', '#ece9f3', 103, 255] ]
-  let l:p.inactive.middle = [ ['#8a84a0', '#ece9f3', 103, 255] ]
-  let l:p.inactive.right = [ ['#8a84a0', '#ece9f3', 103, 255] ]
-  let l:p.tabline.left = [ ['#625c7d', '#ece9f3', 60, 255] ]
-  let l:p.tabline.tabsel = [ ['#26213a', '#f5f3fa', 235, 255] ]
-  let l:p.tabline.middle = [ ['#4a4560', '#e4e1ec', 60, 254] ]
-  let l:p.tabline.right = [ ['#26213a', '#dfdbea', 235, 253] ]
-  let l:p.normal.error = [ ['#e4e1ec', '#c81a48', 254, 161] ]
-  let l:p.normal.warning = [ ['#e4e1ec', '#935c00', 254, 94] ]
+  let l:p.inactive.left = [ ['#7a7490', '#ece9f3', 103, 255] ]
+  let l:p.inactive.middle = [ ['#7a7490', '#ece9f3', 103, 255] ]
+  let l:p.inactive.right = [ ['#7a7490', '#ece9f3', 103, 255] ]
+  let l:p.tabline.left = [ ['#5e5879', '#ece9f3', 60, 255] ]
+  let l:p.tabline.tabsel = [ ['#1e1831', '#f5f3fa', 234, 255] ]
+  let l:p.tabline.middle = [ ['#3d3853', '#e4e1ec', 237, 254] ]
+  let l:p.tabline.right = [ ['#1e1831', '#dfdbea', 234, 253] ]
+  let l:p.normal.error = [ ['#e4e1ec', '#ba033f', 254, 161] ]
+  let l:p.normal.warning = [ ['#e4e1ec', '#8b5704', 254, 94] ]
   return l:p
   endif
   let l:p = {'normal': {}, 'insert': {}, 'visual': {}, 'replace': {}, 'inactive': {}, 'tabline': {}}
